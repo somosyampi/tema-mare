@@ -1,0 +1,233 @@
+{
+  "name": "Tabela de medidas",
+  "icon": "ruler",
+  "pages": [
+    "product",
+    "landing",
+    "page"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "display",
+      "type": "select",
+      "label": "Mostrar",
+      "options": [
+        {
+          "value": "popup",
+          "label": "Numa janela"
+        },
+        {
+          "value": "section",
+          "label": "Na página"
+        }
+      ],
+      "default": "popup",
+      "display": "buttons",
+      "help": "Numa janela, a tabela abre pelo botão Guia de tamanhos, perto da escolha do tamanho. Na página, ela aparece como seção e o botão leva até ela."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Tabela de medidas"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Medidas do corpo, em centímetros. Entre dois tamanhos? Para a calcinha, escolha o maior."
+    },
+    {
+      "id": "size_label",
+      "type": "text",
+      "label": "Primeira coluna",
+      "group": "Tabela",
+      "default": "Tamanho"
+    },
+    {
+      "id": "column1",
+      "type": "text",
+      "label": "Segunda coluna",
+      "group": "Tabela",
+      "default": "Busto"
+    },
+    {
+      "id": "column2",
+      "type": "text",
+      "label": "Terceira coluna",
+      "group": "Tabela",
+      "default": "Cintura"
+    },
+    {
+      "id": "column3",
+      "type": "text",
+      "label": "Quarta coluna",
+      "group": "Tabela",
+      "default": "Quadril",
+      "help": "Vazia, a coluna some."
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Tamanhos",
+      "group": "Tabela",
+      "max": 12,
+      "fields": [
+        {
+          "id": "size",
+          "type": "text",
+          "label": "Tamanho"
+        },
+        {
+          "id": "value1",
+          "type": "text",
+          "label": "Segunda coluna"
+        },
+        {
+          "id": "value2",
+          "type": "text",
+          "label": "Terceira coluna"
+        },
+        {
+          "id": "value3",
+          "type": "text",
+          "label": "Quarta coluna"
+        }
+      ],
+      "default": [
+        {
+          "size": "PP",
+          "value1": "78–82",
+          "value2": "60–64",
+          "value3": "86–90"
+        },
+        {
+          "size": "P",
+          "value1": "83–87",
+          "value2": "65–69",
+          "value3": "91–95"
+        },
+        {
+          "size": "M",
+          "value1": "88–92",
+          "value2": "70–74",
+          "value3": "96–100"
+        },
+        {
+          "size": "G",
+          "value1": "93–97",
+          "value2": "75–79",
+          "value3": "101–105"
+        },
+        {
+          "size": "GG",
+          "value1": "98–102",
+          "value2": "80–84",
+          "value3": "106–110"
+        }
+      ],
+      "help": "Troque pelas medidas das suas peças."
+    },
+    {
+      "id": "how",
+      "type": "richtext",
+      "label": "Como medir",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "list",
+          "items": [
+            [
+              {
+                "text": "Busto: ",
+                "bold": true
+              },
+              {
+                "text": "na parte mais cheia do peito."
+              }
+            ],
+            [
+              {
+                "text": "Cintura: ",
+                "bold": true
+              },
+              {
+                "text": "na parte mais fina do tronco."
+              }
+            ],
+            [
+              {
+                "text": "Quadril: ",
+                "bold": true
+              },
+              {
+                "text": "na parte mais larga, com os pés juntos."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

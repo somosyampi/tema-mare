@@ -1,0 +1,154 @@
+{
+  "name": "Vitrine de coleção",
+  "icon": "collection",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Mais vendidos"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção",
+      "products": 8,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Link para a coleção",
+      "group": "Conteúdo",
+      "default": "Ver tudo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        }
+      ],
+      "default": "grid",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4,
+      "group": "Layout"
+    },
+    {
+      "id": "columns_mobile",
+      "type": "number",
+      "label": "Produtos por linha no celular",
+      "min": 1,
+      "max": 2,
+      "step": 1,
+      "default": 2,
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

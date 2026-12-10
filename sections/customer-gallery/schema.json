@@ -1,0 +1,172 @@
+{
+  "name": "Galeria de clientes",
+  "icon": "images",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Quem usa, posta"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "De férias com a gente"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Marque a loja nas suas fotos de praia: as favoritas aparecem aqui."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Fotos",
+      "max": 12,
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto"
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome ou perfil"
+        },
+        {
+          "id": "quote",
+          "type": "textarea",
+          "label": "Recado"
+        },
+        {
+          "id": "product",
+          "type": "product",
+          "label": "Peça da foto"
+        }
+      ],
+      "help": "Use fotos e recados de clientes, com a autorização delas."
+    },
+    {
+      "id": "product_label",
+      "type": "text",
+      "label": "Link da peça",
+      "group": "Conteúdo",
+      "default": "Ver a peça"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão",
+      "group": "Conteúdo",
+      "help": "Como \"Siga a loja\", com o link do perfil."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "mosaic",
+          "label": "Mosaico"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        }
+      ],
+      "default": "mosaic",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

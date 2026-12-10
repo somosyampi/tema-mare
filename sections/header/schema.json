@@ -1,0 +1,86 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "divider",
+      "type": "boolean",
+      "label": "Linha abaixo do cabeçalho",
+      "group": "Layout",
+      "default": false,
+      "help": "O estilo do cabeçalho e da gaveta fica nas configurações do tema, para os estilos prontos o trocarem."
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento na gaveta",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "menu_title",
+      "type": "text",
+      "label": "Título da gaveta",
+      "group": "Menu",
+      "default": "Menu"
+    },
+    {
+      "id": "menu_whatsapp",
+      "type": "boolean",
+      "label": "Atalho para o WhatsApp na gaveta",
+      "default": true,
+      "group": "Menu",
+      "help": "Com o WhatsApp dos dados da loja."
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Biquíni, maiô, saída de praia…"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao abrir a busca",
+      "group": "Busca",
+      "default": true,
+      "help": "Os termos que os clientes mais buscam na loja. Eles vêm das buscas feitas nela: numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "placeholder": "Biquíni cortininha\nSaída de praia",
+      "help": "Um termo por linha. Aparecem ao abrir a busca, antes dos mais buscados."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Mais buscados",
+      "help": "O título da lista que aparece ao abrir a busca."
+    }
+  ]
+}

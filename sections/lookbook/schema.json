@@ -1,0 +1,181 @@
+{
+  "name": "Lookbook",
+  "icon": "image-text",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Lookbook"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Compre o look"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Toque nos pontos da foto para ver cada peça."
+    },
+    {
+      "id": "looks",
+      "type": "list",
+      "label": "Looks",
+      "max": 6,
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Nome do look"
+        },
+        {
+          "id": "product1",
+          "type": "product",
+          "label": "Peça 1"
+        },
+        {
+          "id": "x1",
+          "type": "number",
+          "label": "Peça 1: posição na largura (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 38
+        },
+        {
+          "id": "y1",
+          "type": "number",
+          "label": "Peça 1: posição na altura (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30
+        },
+        {
+          "id": "product2",
+          "type": "product",
+          "label": "Peça 2"
+        },
+        {
+          "id": "x2",
+          "type": "number",
+          "label": "Peça 2: posição na largura (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 60
+        },
+        {
+          "id": "y2",
+          "type": "number",
+          "label": "Peça 2: posição na altura (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 52
+        },
+        {
+          "id": "product3",
+          "type": "product",
+          "label": "Peça 3"
+        },
+        {
+          "id": "x3",
+          "type": "number",
+          "label": "Peça 3: posição na largura (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 46
+        },
+        {
+          "id": "y3",
+          "type": "number",
+          "label": "Peça 3: posição na altura (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 74
+        }
+      ],
+      "help": "Cada look leva uma foto e até três peças. As posições dizem onde fica o ponto da peça sobre a foto: 0 é a borda esquerda ou de cima, 100 a direita ou de baixo."
+    },
+    {
+      "id": "total_label",
+      "type": "text",
+      "label": "Texto do total",
+      "group": "Conteúdo",
+      "default": "O look completo"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

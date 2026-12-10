@@ -1,0 +1,65 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Avisos",
+      "max": 4,
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "help": "Vazia, a barra mostra o desconto no Pix e as parcelas sem juros da loja."
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Com mais de um aviso",
+      "options": [
+        {
+          "value": "marquee",
+          "label": "Faixa corrida"
+        },
+        {
+          "value": "static",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "marquee",
+      "display": "buttons",
+      "help": "A faixa corrida para para quem pede menos movimento no aparelho."
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Fundo próprio",
+      "help": "Vazio, usa o das configurações do tema."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Texto próprio"
+    }
+  ]
+}

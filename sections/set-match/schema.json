@@ -1,0 +1,139 @@
+{
+  "name": "Compre o conjunto",
+  "icon": "shirts-plus",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Compre o conjunto"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Complete o look"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "A peça que combina com esta, para você levar o conjunto."
+    },
+    {
+      "id": "pairs",
+      "type": "list",
+      "label": "Peças que combinam",
+      "max": 50,
+      "fields": [
+        {
+          "id": "piece",
+          "type": "product",
+          "label": "Peça"
+        },
+        {
+          "id": "match",
+          "type": "product",
+          "label": "Combina com"
+        }
+      ],
+      "help": "Ligue cada top à calcinha do mesmo conjunto, por exemplo. A seção aparece na página das duas peças."
+    },
+    {
+      "id": "current_label",
+      "type": "text",
+      "label": "Rótulo da peça da página",
+      "group": "Textos",
+      "default": "Você está vendo"
+    },
+    {
+      "id": "match_label",
+      "type": "text",
+      "label": "Rótulo da outra peça",
+      "group": "Textos",
+      "default": "Combina com"
+    },
+    {
+      "id": "total_label",
+      "type": "text",
+      "label": "Texto do total",
+      "group": "Textos",
+      "default": "O conjunto completo"
+    },
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Botão",
+      "group": "Textos",
+      "default": "Escolher o tamanho da outra peça",
+      "help": "Nas peças sem variação, o botão põe a peça direto na sacola."
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Nota",
+      "group": "Textos",
+      "default": "Cada peça vai no tamanho que você escolher."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

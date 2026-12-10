@@ -1,0 +1,156 @@
+{
+  "name": "Lista de categorias",
+  "icon": "collections-grid",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Para cada momento de praia"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Categorias",
+      "max": 12,
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem",
+          "help": "Vazia, usa a capa da categoria."
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "label": "Legenda",
+          "help": "Uma linha curta embaixo do nome."
+        }
+      ],
+      "help": "Vazia, a seção mostra as categorias principais da loja. O estilo (arcos, boias ou cartões) fica nas configurações do tema."
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Por linha no computador",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 4,
+      "group": "Layout"
+    },
+    {
+      "id": "mobile",
+      "type": "select",
+      "label": "No celular",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Em grade"
+        },
+        {
+          "value": "rail",
+          "label": "Em carrossel"
+        }
+      ],
+      "default": "rail",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

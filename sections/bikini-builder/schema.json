@@ -1,0 +1,130 @@
+{
+  "name": "Monte seu biquíni",
+  "icon": "shirts-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Monte seu biquíni"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Top e calcinha, do seu jeito"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Vendidos separados: escolha o tamanho certo para cima e para baixo e combine cores e estampas."
+    },
+    {
+      "id": "top_title",
+      "type": "text",
+      "label": "Título da primeira coleção",
+      "group": "Peças",
+      "default": "Escolha o top"
+    },
+    {
+      "id": "top",
+      "type": "collection",
+      "label": "Primeira coleção",
+      "products": 8,
+      "group": "Peças",
+      "help": "Os tops, por exemplo."
+    },
+    {
+      "id": "bottom_title",
+      "type": "text",
+      "label": "Título da segunda coleção",
+      "group": "Peças",
+      "default": "Escolha a calcinha"
+    },
+    {
+      "id": "bottom",
+      "type": "collection",
+      "label": "Segunda coleção",
+      "products": 8,
+      "group": "Peças",
+      "help": "As calcinhas, por exemplo."
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Link para cada coleção",
+      "group": "Peças",
+      "default": "Ver todos"
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Nota embaixo",
+      "group": "Peças",
+      "default": "Tamanhos diferentes em cima e embaixo? Aqui pode."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

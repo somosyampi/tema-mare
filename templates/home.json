@@ -1,0 +1,16 @@
+{
+  "sections": [
+    { "id": "banner", "type": "hero" },
+    { "id": "beneficios", "type": "trust-bar" },
+    { "id": "estilos", "type": "style-chips" },
+    { "id": "destaques", "type": "collection" },
+    { "id": "monte-seu-biquini", "type": "bikini-builder" },
+    { "id": "categorias", "type": "categories" },
+    { "id": "lookbook", "type": "lookbook" },
+    { "id": "historia", "type": "image-text" },
+    { "id": "depoimentos", "type": "testimonials" },
+    { "id": "clientes", "type": "customer-gallery" },
+    { "id": "duvidas", "type": "faq" },
+    { "id": "lista-vip", "type": "newsletter" }
+  ]
+}

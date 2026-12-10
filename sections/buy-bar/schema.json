@@ -1,0 +1,24 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "cart",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "label",
+      "type": "text",
+      "label": "Texto do botão",
+      "default": "Comprar agora",
+      "help": "O botão leva ao bloco de compra da página."
+    },
+    {
+      "id": "show_pix",
+      "type": "boolean",
+      "label": "Preço no Pix",
+      "default": true
+    }
+  ]
+}

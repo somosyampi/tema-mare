@@ -1,0 +1,35 @@
+{
+  "name": "Barra de contato",
+  "icon": "phone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "message",
+      "type": "text",
+      "label": "Mensagem",
+      "help": "Um texto curto à esquerda, como o horário do atendimento."
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "default": true,
+      "help": "Os números vêm dos dados da loja."
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "default": false
+    },
+    {
+      "id": "tracking",
+      "type": "url",
+      "label": "Link de rastreio do pedido"
+    }
+  ]
+}

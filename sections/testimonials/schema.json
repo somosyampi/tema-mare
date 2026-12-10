@@ -1,0 +1,213 @@
+{
+  "name": "Depoimentos",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "O que dizem nossas clientes"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "reviews",
+      "type": "reviews",
+      "label": "Avaliações da loja",
+      "max": 12,
+      "group": "Conteúdo",
+      "help": "Avaliações publicadas na loja, com a nota e o produto."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Depoimentos escritos",
+      "group": "Conteúdo",
+      "max": 12,
+      "fields": [
+        {
+          "id": "quote",
+          "type": "textarea",
+          "label": "Depoimento"
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "detail",
+          "type": "text",
+          "label": "Detalhe",
+          "help": "A cidade ou a peça que ela comprou."
+        },
+        {
+          "id": "rating",
+          "type": "select",
+          "label": "Nota",
+          "options": [
+            {
+              "value": 5,
+              "label": "5 estrelas"
+            },
+            {
+              "value": 4,
+              "label": "4 estrelas"
+            },
+            {
+              "value": 3,
+              "label": "3 estrelas"
+            },
+            {
+              "value": 0,
+              "label": "Sem nota"
+            }
+          ],
+          "default": 5
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "options": [
+        {
+          "value": "postcards",
+          "label": "Cartões-postais"
+        },
+        {
+          "value": "bubbles",
+          "label": "Balões"
+        }
+      ],
+      "default": "postcards",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        }
+      ],
+      "default": "grid",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Por linha no computador",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3,
+      "group": "Layout"
+    },
+    {
+      "id": "stars",
+      "type": "boolean",
+      "label": "Mostrar as estrelas",
+      "default": true,
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "sections": [
+    {
+      "id": "beneficios",
+      "type": "trust-bar"
+    },
+    {
+      "id": "offer",
+      "type": "kit-offer"
+    },
+    {
+      "id": "barra-de-compra",
+      "type": "buy-bar"
+    },
+    {
+      "id": "guarantees",
+      "type": "kit-guarantees",
+      "settings": {
+        "items": [
+          {
+            "icon": "truck",
+            "title": "Entrega para todo o Brasil",
+            "text": "Frete e prazo calculados no checkout, pelo seu CEP."
+          },
+          {
+            "icon": "return",
+            "title": "Troca facilitada",
+            "text": "Fale com a gente pelo atendimento da loja."
+          },
+          {
+            "icon": "lock",
+            "title": "Compra segura",
+            "text": "Seus dados protegidos do começo ao fim."
+          },
+          {
+            "icon": "pix",
+            "title": "Pix ou cartão",
+            "text": "Pague como preferir, nas condições do checkout."
+          }
+        ]
+      }
+    },
+    {
+      "id": "story",
+      "type": "kit-story",
+      "settings": {
+        "title": "Pensado para o seu verão",
+        "text": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Do caimento ao tecido, cada detalhe foi escolhido para você aproveitar a praia sem se preocupar com nada."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Conte aqui a história da peça: de onde vem a estampa, como ela veste e por que ela vai ser a favorita da sua mala."
+              }
+            ]
+          }
+        ],
+        "button": "Quero a minha"
+      }
+    },
+    {
+      "id": "tecido",
+      "type": "fabric"
+    },
+    {
+      "id": "medidas",
+      "type": "size-table",
+      "settings": {
+        "display": "section"
+      }
+    },
+    {
+      "id": "cuidados",
+      "type": "care"
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews",
+      "settings": {
+        "title": "Quem já usou"
+      }
+    },
+    {
+      "id": "combos",
+      "type": "kit-combos"
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq",
+      "settings": {
+        "items": [
+          {
+            "question": "Como escolho o meu tamanho?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Confira a tabela de medidas desta página. Entre dois tamanhos, escolha o maior para a parte de baixo."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Qual é o prazo de entrega?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "O prazo e o valor do frete aparecem no checkout, calculados a partir do seu CEP, antes de você finalizar a compra."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Posso trocar?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Sim, dentro do prazo da política de trocas da loja. Por higiene, a peça precisa voltar sem uso, com a etiqueta e o forro de proteção."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Quais são as formas de pagamento?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Você pode pagar com cartão de crédito, Pix ou boleto, conforme as opções que aparecem no checkout."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

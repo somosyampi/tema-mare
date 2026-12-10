@@ -1,0 +1,322 @@
+{
+  "name": "Benefícios do tecido",
+  "icon": "sparkles",
+  "pages": [
+    "home",
+    "product",
+    "landing"
+  ],
+  "manual": "Os benefícios são texto seu: confira se valem para as peças da página. Informação falsa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Benefícios do tecido"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Feito para o sol e o mar"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Conte o que a malha das suas peças tem de especial."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Benefícios",
+      "max": 6,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Favorito / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol / Proteção UV",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "wave",
+              "label": "Mar / Ondas",
+              "image": "/icons/wave.svg"
+            },
+            {
+              "value": "umbrella",
+              "label": "Guarda-sol / Praia",
+              "image": "/icons/umbrella.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Água / Secagem rápida",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "layers",
+              "label": "Forro / Camadas",
+              "image": "/icons/layers.svg"
+            },
+            {
+              "value": "feather",
+              "label": "Leveza / Toque macio",
+              "image": "/icons/feather.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas / Tamanho",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "bag",
+              "label": "Sacola",
+              "image": "/icons/bag.svg"
+            },
+            {
+              "value": "hand-wash",
+              "label": "Lavar à mão",
+              "image": "/icons/hand-wash.svg"
+            },
+            {
+              "value": "no-wring",
+              "label": "Não torcer",
+              "image": "/icons/no-wring.svg"
+            },
+            {
+              "value": "shade-dry",
+              "label": "Secar à sombra",
+              "image": "/icons/shade-dry.svg"
+            },
+            {
+              "value": "no-bleach",
+              "label": "Sem alvejante",
+              "image": "/icons/no-bleach.svg"
+            }
+          ],
+          "display": "images",
+          "default": "sun"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "sun",
+          "title": "Proteção UV",
+          "text": "Malha com fator de proteção contra os raios do sol."
+        },
+        {
+          "icon": "drop",
+          "title": "Secagem rápida",
+          "text": "Seca entre um mergulho e outro."
+        },
+        {
+          "icon": "layers",
+          "title": "Forro duplo",
+          "text": "Não fica transparente, nem molhada."
+        },
+        {
+          "icon": "wave",
+          "title": "Resiste ao cloro e ao sal",
+          "text": "Cor e elasticidade por mais verões."
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "grid",
+          "label": "Título em cima"
+        }
+      ],
+      "default": "split",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

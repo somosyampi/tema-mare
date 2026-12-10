@@ -1,0 +1,170 @@
+{
+  "name": "Por estilo",
+  "icon": "tag",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Por estilo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Encontre o seu corte"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Estilos",
+      "max": 12,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link",
+          "help": "Sem categoria nem link, o estilo leva à busca pelo próprio nome."
+        }
+      ],
+      "default": [
+        {
+          "label": "Cortininha"
+        },
+        {
+          "label": "Asa-delta"
+        },
+        {
+          "label": "Hot pant"
+        },
+        {
+          "label": "Tomara que caia"
+        },
+        {
+          "label": "Maiô cavado"
+        },
+        {
+          "label": "Saída de praia"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "options": [
+        {
+          "value": "pills",
+          "label": "Pílulas"
+        },
+        {
+          "value": "bubbles",
+          "label": "Bolhas com foto"
+        }
+      ],
+      "default": "pills",
+      "group": "Layout",
+      "help": "Nas bolhas, a foto vem do campo Foto ou da capa da categoria."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "s",
+      "display": "buttons",
+      "group": "Estilo"
+    }
+  ]
+}

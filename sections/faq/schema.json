@@ -1,0 +1,217 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Perguntas frequentes"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Reunimos as dúvidas mais comuns sobre tamanhos, trocas e cuidados. Se a sua não estiver aqui, fale com a gente."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "group": "Conteúdo",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "Como escolho o meu tamanho?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Confira a tabela de medidas na página de cada peça. Top e calcinha são vendidos separados: você pode escolher um tamanho para cada um."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Posso trocar biquíni e maiô?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Sim, dentro do prazo da política de trocas da loja. Por higiene, a peça precisa voltar sem uso, com a etiqueta e o forro de proteção."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O prazo e o valor do frete aparecem no checkout, calculados a partir do seu CEP, antes de você finalizar a compra."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Você pode pagar com cartão de crédito, Pix ou boleto, conforme as opções que aparecem no checkout."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Como cuido da minha peça?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Lave à mão em água fria, enxágue depois do mar ou da piscina e seque à sombra. Assim a cor e o elástico duram mais."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link de contato",
+      "group": "Conteúdo",
+      "help": "Vazio, o link não aparece."
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link de contato",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "default": "split",
+      "display": "buttons"
+    },
+    {
+      "id": "single",
+      "type": "boolean",
+      "label": "Uma resposta aberta por vez",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "first_open",
+      "type": "boolean",
+      "label": "Primeira pergunta aberta",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

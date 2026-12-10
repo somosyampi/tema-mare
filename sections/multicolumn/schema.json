@@ -1,0 +1,376 @@
+{
+  "name": "Colunas com ícones",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Por que comprar com a gente"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Colunas",
+      "group": "Conteúdo",
+      "max": 8,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Favorito / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol / Proteção UV",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "wave",
+              "label": "Mar / Ondas",
+              "image": "/icons/wave.svg"
+            },
+            {
+              "value": "umbrella",
+              "label": "Guarda-sol / Praia",
+              "image": "/icons/umbrella.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Água / Secagem rápida",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "layers",
+              "label": "Forro / Camadas",
+              "image": "/icons/layers.svg"
+            },
+            {
+              "value": "feather",
+              "label": "Leveza / Toque macio",
+              "image": "/icons/feather.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas / Tamanho",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "bag",
+              "label": "Sacola",
+              "image": "/icons/bag.svg"
+            },
+            {
+              "value": "hand-wash",
+              "label": "Lavar à mão",
+              "image": "/icons/hand-wash.svg"
+            },
+            {
+              "value": "no-wring",
+              "label": "Não torcer",
+              "image": "/icons/no-wring.svg"
+            },
+            {
+              "value": "shade-dry",
+              "label": "Secar à sombra",
+              "image": "/icons/shade-dry.svg"
+            },
+            {
+              "value": "no-bleach",
+              "label": "Sem alvejante",
+              "image": "/icons/no-bleach.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        },
+        {
+          "id": "link_label",
+          "type": "text",
+          "label": "Texto do link"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "award",
+          "title": "Qualidade em cada detalhe",
+          "text": "Produtos escolhidos com critério, com acabamento e materiais que duram."
+        },
+        {
+          "icon": "truck",
+          "title": "Entrega com cuidado",
+          "text": "Seu pedido sai bem embalado e você acompanha cada etapa até a sua casa."
+        },
+        {
+          "icon": "chat",
+          "title": "Atendimento de verdade",
+          "text": "Ficou com dúvida? Fale com a gente antes, durante e depois da compra."
+        }
+      ]
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Colunas no computador",
+      "group": "Layout",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "icon_style",
+      "type": "select",
+      "label": "Ícones",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "plain",
+          "label": "Simples"
+        },
+        {
+          "value": "circle",
+          "label": "Em círculo"
+        }
+      ],
+      "default": "circle",
+      "display": "buttons"
+    },
+    {
+      "id": "cards",
+      "type": "boolean",
+      "label": "Colunas em cartões",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema. Com fundo de superfície, de mar ou de contraste, a seção ganha as bordas em onda das configurações do tema."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

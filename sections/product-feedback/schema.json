@@ -1,0 +1,26 @@
+{
+  "name": "Avaliações e dúvidas",
+  "icon": "comment",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "reviews_title",
+      "type": "text",
+      "label": "Título das avaliações",
+      "default": "Quem já usou"
+    },
+    {
+      "id": "visible",
+      "type": "number",
+      "label": "Avaliações visíveis",
+      "help": "As outras aparecem ao pedir para ver mais.",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 4
+    }
+  ]
+}

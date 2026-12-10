@@ -1,0 +1,175 @@
+{
+  "name": "Banner principal",
+  "icon": "banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banner",
+      "max": 1,
+      "group": "Imagem",
+      "help": "A foto do computador e a do celular vêm do banner. O estilo (tela cheia, arco ou cartão-postal) fica nas configurações do tema."
+    },
+    {
+      "id": "video",
+      "type": "url",
+      "label": "Vídeo do YouTube",
+      "group": "Imagem",
+      "help": "Toca sem som e em loop, sobre a foto do banner, pelo modo sem cookies do YouTube. Cole o endereço do vídeo."
+    },
+    {
+      "id": "video_mobile",
+      "type": "boolean",
+      "label": "Vídeo também no celular",
+      "default": false,
+      "group": "Imagem",
+      "help": "Desligado, o celular mostra só a foto e economiza os dados de quem visita."
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Escurecer a foto (%)",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "default": 30,
+      "group": "Imagem",
+      "help": "No estilo de tela cheia, deixa o texto legível sobre a foto."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Nova coleção de verão"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "O verão começa aqui"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Biquínis, maiôs e saídas de praia com caimento perfeito, para você viver a estação do seu jeito."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão principal",
+      "group": "Conteúdo",
+      "default": "Comprar a coleção"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão principal",
+      "group": "Conteúdo",
+      "help": "Vazio, leva à primeira categoria da loja."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Botão secundário",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do botão secundário",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Nota abaixo dos botões",
+      "group": "Conteúdo",
+      "help": "Uma linha curta, como uma condição de frete ou de troca."
+    },
+    {
+      "id": "stamp",
+      "type": "text",
+      "label": "Selo do cartão-postal",
+      "group": "Conteúdo",
+      "default": "Verão",
+      "help": "No estilo cartão-postal, a palavra do carimbo no canto."
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "options": [
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        },
+        {
+          "value": "l",
+          "label": "Alta"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        }
+      ],
+      "default": "full",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Texto",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores do texto ao lado",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "group": "Estilo",
+      "help": "Nos estilos de arco e cartão-postal."
+    }
+  ]
+}

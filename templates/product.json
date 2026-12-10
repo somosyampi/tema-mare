@@ -1,0 +1,12 @@
+{
+  "sections": [
+    { "id": "main", "type": "product-main" },
+    { "id": "conjunto", "type": "set-match" },
+    { "id": "medidas", "type": "size-table" },
+    { "id": "cuidados", "type": "care" },
+    { "id": "combos", "type": "product-combos" },
+    { "id": "feedback", "type": "product-feedback" },
+    { "id": "related", "type": "product-related" },
+    { "id": "barra-de-compra", "type": "buy-bar" }
+  ]
+}

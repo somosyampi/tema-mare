@@ -1,0 +1,146 @@
+{
+  "name": "Barra de pré-venda",
+  "icon": "clock",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "landing"
+  ],
+  "limit": 1,
+  "manual": "O prazo da contagem é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "badge",
+      "type": "text",
+      "label": "Selo",
+      "default": "Pré-venda"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Coleção de verão em pré-venda"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "default": "Garanta a sua antes de todo mundo."
+    },
+    {
+      "id": "countdown",
+      "type": "boolean",
+      "label": "Contagem regressiva",
+      "default": true
+    },
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "A contagem termina",
+      "options": [
+        {
+          "value": "date",
+          "label": "Numa data"
+        },
+        {
+          "value": "daily",
+          "label": "Todo dia às 23:59"
+        }
+      ],
+      "default": "date",
+      "display": "buttons",
+      "visible_if": {
+        "countdown": true
+      }
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Data e hora do fim",
+      "visible_if": {
+        "countdown": true,
+        "mode": "date"
+      },
+      "help": "Sem data, a contagem não aparece."
+    },
+    {
+      "id": "countdown_title",
+      "type": "text",
+      "label": "Título da contagem",
+      "default": "Termina em"
+    },
+    {
+      "id": "ended_text",
+      "type": "text",
+      "label": "Depois do fim",
+      "default": "Pré-venda encerrada"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão",
+      "default": "Garantir a minha"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "bar",
+          "label": "Faixa"
+        },
+        {
+          "value": "card",
+          "label": "Cartão"
+        }
+      ],
+      "default": "bar",
+      "display": "buttons",
+      "group": "Estilo"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Mar"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "accent",
+      "group": "Estilo"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Fundo próprio",
+      "group": "Estilo"
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Texto próprio",
+      "group": "Estilo"
+    }
+  ]
+}
