@@ -32,17 +32,17 @@
       "label": "Com mais de um aviso",
       "options": [
         {
-          "value": "marquee",
-          "label": "Faixa corrida"
-        },
-        {
           "value": "static",
           "label": "Lado a lado"
+        },
+        {
+          "value": "marquee",
+          "label": "Faixa corrida"
         }
       ],
-      "default": "marquee",
+      "default": "static",
       "display": "buttons",
-      "help": "A faixa corrida para para quem pede menos movimento no aparelho."
+      "help": "A faixa corrida para para quem pede menos movimento no aparelho e ao passar o mouse."
     },
     {
       "id": "only_home",
