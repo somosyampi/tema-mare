@@ -77,8 +77,8 @@ desenha.
 - A compra (`LandingOffer`), a contagem regressiva (`LandingCountdown`) e as pessoas na loja (`LandingVisitors`)
   são ilhas registradas no `src/client.tsx`. A compra aproveita o tamanho das fotos e os textos da página de
   produto (`sections/product-main/`) e mostra o Guia de tamanhos quando a página tem a Tabela de medidas.
-- Valem também na landing page as seções de conteúdo que só leem os próprios campos (`banners`, `carousel`,
-  `faq`, `image-text`, `logos`, `multicolumn`, `perks`, `rich-text`, `testimonials`, `trust-bar`, `video`) e as de
+- Valem também na landing page as seções de conteúdo que só leem os próprios campos (`banners`, `faq`,
+  `image-text`, `logos`, `multicolumn`, `rich-text`, `testimonials`, `trust-bar`, `video`) e as de
   conversão do tema: `presale-bar` (pré-venda com contagem, com `manual`), `fabric` (benefícios do tecido, com
   `manual`), `size-table`, `care`, `set-match`, `buy-bar` e `customer-gallery`. As que leem `model.product`
   (`set-match`, `buy-bar`) desenham na página de produto e na landing page.
