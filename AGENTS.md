@@ -77,8 +77,8 @@ desenha.
 - A compra (`LandingOffer`), a contagem regressiva (`LandingCountdown`) e as pessoas na loja (`LandingVisitors`)
   são ilhas registradas no `src/client.tsx`. A compra aproveita o tamanho das fotos e os textos da página de
   produto (`sections/product-main/`) e mostra o Guia de tamanhos quando a página tem a Tabela de medidas.
-- Valem também na landing page as seções de conteúdo que só leem os próprios campos (`banners`, `faq`,
-  `image-text`, `logos`, `multicolumn`, `rich-text`, `testimonials`, `trust-bar`, `video`) e as de
+- Valem também na landing page as seções de conteúdo que só leem os próprios campos (`banners`, `carousel`,
+  `faq`, `image-text`, `logos`, `multicolumn`, `perks`, `rich-text`, `testimonials`, `trust-bar`, `video`) e as de
   conversão do tema: `presale-bar` (pré-venda com contagem, com `manual`), `fabric` (benefícios do tecido, com
   `manual`), `size-table`, `care`, `set-match`, `buy-bar` e `customer-gallery`. As que leem `model.product`
   (`set-match`, `buy-bar`) desenham na página de produto e na landing page.
@@ -94,8 +94,8 @@ desenha.
 - O painel de filtros é o `aside#filtros` do store-components; pelo `id`, ele volta aberto depois da troca.
   Painel novo precisa de `id` fixo. Painéis em popover (menu, filtros) só ganham `display` próprio quando abertos:
   fechados, ficam com o `display: none` do navegador, para os links deles não entrarem no Tab.
-- Enquanto a página nova não chega, a área ganha `data-yampi-loading` e `aria-busy`: a grade de produtos esmaece
-  e deixa de receber cliques, só em CSS.
+- Enquanto a página nova não chega, a área ganha `data-yampi-loading` e `aria-busy`: os cards viram o esqueleto,
+  só em CSS, com a animação sob `prefers-reduced-motion: no-preference`.
 - Depois da troca, o `src/client.tsx` monta as ilhas da área nova (evento `yampi:listing`) e solta as que saíram
   da página.
 
@@ -103,13 +103,15 @@ desenha.
 
 - A configuração global "Largura da página" (`page_layout`) escolhe entre a página contida e a tela cheia. Na
   tela cheia, o `<main>` leva `data-width="full"` e a `--max` vira `100vw`.
-- A página de produto tem três layouts (`product_layout`): o carrossel na largura toda com as informações embaixo
-  em duas colunas (compra à esquerda, descrição à direita), a grade de fotos com a compra fixa ao lado e a foto
-  única com miniaturas. Nos dois primeiros, as fotos saem fora da `ProductView`, que fica com a galeria escondida
+- A página de produto tem três layouts (`product_layout`): o carrossel na largura toda com título, preço e compra
+  lado a lado logo embaixo e a descrição depois, a grade de fotos com a compra fixa ao lado e a foto única com
+  miniaturas. No carrossel, a altura das fotos (`--rail-h`) acompanha a da tela para o preço, o Pix e o botão (ou a
+  numeração) caberem na primeira tela, a partir de 1440 × 900. Nos dois primeiros, as fotos saem fora da `ProductView`, que fica com a galeria escondida
   e o mesmo `sizes` da primeira foto, para o navegador baixá-la uma vez só. Com uma foto só, vale a foto única.
 - O que o tema passa à `ProductView` (guia de tamanhos, garantias, kits, descrição) chega dentro de um
   `yampi-slot`, com `display: contents`: a ordem visual da coluna de compra sai de `order` no CSS, com o guia de
-  tamanhos logo acima do botão.
+  tamanhos logo acima do botão. No carrossel do computador, as três colunas são multicoluna (`columns`), que segue
+  a ordem do HTML: o guia fica abaixo do botão.
 - O Guia de tamanhos aparece quando a página tem a seção Tabela de medidas: abre a tabela numa janela (popover
   `#guia-de-tamanhos`) ou leva até ela, se ela estiver na página.
 - A barra de compra fixa (`buy-bar`) aparece no computador quando o bloco de compra (`#comprar .buy`) sai da tela,
@@ -129,7 +131,8 @@ desenha.
 - **Tom:** verão o ano todo, leve e ensolarado. Os textos falam com "você", em frases curtas, com o vocabulário da
   praia ("sacola", "peça", "conjunto", "top", "calcinha", "cortininha", "asa-delta", "saída de praia").
 - **Tipografia:** Gilda Display nos títulos, serifada e delicada, num peso só e com as letras um pouco juntas
-  (-0,01em); Work Sans no texto, com os rótulos e o menu em maiúsculas espaçadas. O editor oferece ainda a
+  (-0,01em) e entrelinha de 1,2, para o til e o acento das maiúsculas (Ã, É, Ç) não encostarem na linha vizinha;
+  Work Sans no texto, com os rótulos e o menu em maiúsculas espaçadas. O editor oferece ainda a
   Marcellus (serifada, clássica, ótima em maiúsculas).
 - **Cores:** areia, mar e sol. `--c-bg` areia clara, `--c-surface` areia, `--c-text` azul-petróleo quase preto,
   `--c-accent` (Mar) azul-oceano nos botões, nas ondas e nas seções de mar, `--c-sun` (Sol) amarelo nos brilhos, nas

@@ -38,7 +38,7 @@ export default function Lookbook({ id, settings, preview }: Props) {
             return (
               <li key={look.index} className="look">
                 <div className="look-media">
-                  {look.image ? <Image src={look.image.url} alt={look.image.alt || look.title} fill sizes="(min-width: 900px) 30vw, 78vw" /> : <span className="look-art" aria-hidden="true" />}
+                  {look.image && <Image src={look.image.url} alt={look.image.alt || look.title} fill sizes="(min-width: 900px) 30vw, 78vw" />}
                   {look.spots.map((spot, n) => {
                     const [photo] = spot.product.images.data
                     return (

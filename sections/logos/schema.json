@@ -58,6 +58,25 @@
       ]
     },
     {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Fixa"
+        },
+        {
+          "value": "marquee",
+          "label": "Passando"
+        }
+      ],
+      "default": "row",
+      "display": "buttons",
+      "help": "Passando, a faixa corre devagar e para quando o visitante pede menos movimento."
+    },
+    {
       "id": "height",
       "type": "number",
       "label": "Altura dos logos (px)",

@@ -242,17 +242,16 @@
       "label": "Layout",
       "options": [
         {
-          "value": "row",
-          "label": "Em linha"
-        },
-        {
           "value": "marquee",
           "label": "Faixa corrida"
+        },
+        {
+          "value": "row",
+          "label": "Em linha"
         }
       ],
-      "default": "row",
-      "display": "buttons",
-      "help": "A faixa corrida para para quem pede menos movimento no aparelho e ao passar o mouse."
+      "default": "marquee",
+      "display": "buttons"
     },
     {
       "id": "scheme",

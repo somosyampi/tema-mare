@@ -9,18 +9,32 @@ export default function Logos({ settings, store, preview }: Props) {
   const items = (settings.items as Settings[]).filter((item) => item.image || item.name)
   const logos = items.length || !preview ? items : EXAMPLES
   if (!logos.length) return null
+  const marquee = settings.layout === 'marquee'
+  const list = (copy: boolean) => (
+    <ul className="logo-list" aria-hidden={copy || undefined}>
+      {logos.map((logo, index) => {
+        const mark = logo.image ? <Image src={logo.image.url} alt={copy ? '' : logo.image.alt || logo.name || ''} width={240} height={120} sizes="240px" /> : <span className="logo-word">{logo.name}</span>
+        return <li key={index}>{logo.link ? <Link href={route(logo.link, store)} tabIndex={copy ? -1 : undefined}>{mark}</Link> : mark}</li>
+      })}
+    </ul>
+  )
 
   return (
     <Block settings={settings} name="logos">
       <div className="wrap">
         <Intro settings={settings} center />
-        <ul className="logo-list" data-mono={settings.monochrome || undefined} style={{ '--logo-h': `${settings.height ?? 40}px` } as CSSProperties}>
-          {logos.map((logo, index) => {
-            const mark = logo.image ? <Image src={logo.image.url} alt={logo.image.alt || logo.name || ''} width={240} height={120} sizes="240px" /> : <span className="logo-word">{logo.name}</span>
-            return <li key={index}>{logo.link ? <Link href={route(logo.link, store)}>{mark}</Link> : mark}</li>
-          })}
-        </ul>
       </div>
+      {/* A segunda cópia emenda o fim da faixa no começo; quem ouve a página só ouve a primeira. */}
+      <div className="logo-strip" data-layout={settings.layout} data-mono={settings.monochrome || undefined} style={{ '--logo-h': `${settings.height ?? 40}px` } as CSSProperties}>
+        {list(false)}
+        {marquee && list(true)}
+      </div>
+      {marquee && (
+        <label className="marquee-toggle">
+          <input type="checkbox" />
+          <span>Pausar a faixa</span>
+        </label>
+      )}
     </Block>
   )
 }
