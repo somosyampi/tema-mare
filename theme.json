@@ -1,6 +1,6 @@
 {
   "name": "Maré",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,7 @@
       "Três estilos prontos: Beira-mar, Coral e Noite de verão"
     ],
     "changes": [
-      "Primeira versão do tema, com ondas entre as seções, produto em carrossel horizontal, Monte seu biquíni, lookbook e landing pages para o verão."
+      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
     ],
     "segments": [
       "moda"
