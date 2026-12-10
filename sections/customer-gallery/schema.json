@@ -1,6 +1,6 @@
 {
   "name": "Galeria de clientes",
-  "icon": "images",
+  "icon": "image",
   "pages": [
     "home",
     "product",
