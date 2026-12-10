@@ -32,6 +32,7 @@ function Panel({ category }: { category: Category }) {
 export default function Header({ settings, store, model }: Props) {
   const global = model.settings
   const style = (global.header_style as string) || 'float'
+  const over = global.header_transparent !== false && model.sections[0]?.type === 'hero' && (global.hero_style || 'full') === 'full'
   const promotions = settings.promotions !== false ? store.promotions : []
   const whatsapp = settings.menu_whatsapp !== false && store.company.whatsapp?.number ? store.company.whatsapp : null
   const logo = (
@@ -45,7 +46,7 @@ export default function Header({ settings, store, model }: Props) {
       className="site-header"
       data-style={style}
       data-sticky={global.header_sticky !== false || undefined}
-      data-transparent={global.header_transparent !== false || undefined}
+      data-over={over || undefined}
       data-mobile-menu={global.mobile_menu || 'drawer'}
       data-divider={settings.divider || undefined}
     >

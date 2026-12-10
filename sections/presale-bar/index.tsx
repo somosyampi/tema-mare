@@ -7,7 +7,14 @@ export default function PresaleBar({ settings, store }: Props) {
   const countdown = settings.countdown !== false && (settings.mode !== 'date' || settings.ends_at)
 
   return (
-    <section className="presale" data-scheme={settings.scheme || 'accent'} data-layout={settings.layout || 'bar'} style={ownColors(settings)} aria-label={settings.title || 'Pré-venda'}>
+    <section
+      className="presale"
+      data-scheme={settings.scheme || 'accent'}
+      data-wave={settings.scheme === 'bg' || settings.layout === 'card' ? undefined : ''}
+      data-layout={settings.layout || 'bar'}
+      style={ownColors(settings)}
+      aria-label={settings.title || 'Pré-venda'}
+    >
       <div className="presale-inner wrap">
         <p className="presale-text">
           {settings.badge && <span className="presale-badge">{settings.badge}</span>}

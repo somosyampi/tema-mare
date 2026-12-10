@@ -82,7 +82,7 @@ desenha.
   conversão do tema: `presale-bar` (pré-venda com contagem, com `manual`), `fabric` (benefícios do tecido, com
   `manual`), `size-table`, `care`, `set-match`, `buy-bar` e `customer-gallery`. As que leem `model.product`
   (`set-match`, `buy-bar`) desenham na página de produto e na landing page.
-- O CSS das landing pages fica no fim do `styles/theme.css`, nas regras de `main[data-page='landing']`.
+- O CSS das landing pages fica no fim do `styles/theme.css`, nas regras dos atributos `data-lp*` do `<main>`.
 
 ## Busca e filtros
 
@@ -94,8 +94,8 @@ desenha.
 - O painel de filtros é o `aside#filtros` do store-components; pelo `id`, ele volta aberto depois da troca.
   Painel novo precisa de `id` fixo. Painéis em popover (menu, filtros) só ganham `display` próprio quando abertos:
   fechados, ficam com o `display: none` do navegador, para os links deles não entrarem no Tab.
-- Enquanto a página nova não chega, a área ganha `data-yampi-loading` e `aria-busy`: os cards viram o esqueleto,
-  só em CSS, com a animação sob `prefers-reduced-motion: no-preference`.
+- Enquanto a página nova não chega, a área ganha `data-yampi-loading` e `aria-busy`: a grade de produtos esmaece
+  e deixa de receber cliques, só em CSS.
 - Depois da troca, o `src/client.tsx` monta as ilhas da área nova (evento `yampi:listing`) e solta as que saíram
   da página.
 
@@ -136,10 +136,12 @@ desenha.
   estrelas e no sol das artes, e `--c-sale` terracota na promoção e na urgência. `--c-save` verde no Pix e no
   cashback.
 - **Formas e ritmo:** curvas. As seções com fundo próprio ganham uma onda em cima e embaixo (`section_waves`:
-  onda suave, marola ou retas), feita com uma máscara SVG que se emenda na da vizinha; o rodapé também. Arcos nas
+  onda suave, marola ou retas), feita com uma máscara SVG que se emenda na da vizinha; o rodapé também. Quem marca
+  a seção é o `data-wave`, que o `Block` e as faixas põem quando o esquema não é o do fundo. Arcos nas
   fotos (categorias, card, banner, galeria), botões em pílula e cantos de 22px (`--radius`). Sem foto, o banner
   desenha um pôr do sol no mar com as cores do tema.
-- **Variações:** cabeçalho transparente com o menu no centro, ilha flutuante que encolhe ao rolar ou clássico;
+- **Variações:** cabeçalho transparente com o menu no centro (só sobre o banner de tela cheia que abre a página:
+  o `header` confere e escreve `data-over`), ilha flutuante que encolhe ao rolar ou clássico;
   gaveta do menu lateral, de baixo ou em tela cheia; banner de tela cheia, em arco ou cartão-postal; categorias em
   arcos, boias ou cartões; card em retrato arredondado, cartão-postal ou arco; galeria em carrossel, grade ou foto
   única, com fotos arredondadas, em arco ou retas; carrinho em gaveta flutuante, janela ou sob o ícone; rodapé com

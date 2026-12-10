@@ -71,7 +71,14 @@ export const ownColors = (settings: Settings) => ({ '--bg': settings.background 
 
 export function Block({ settings, name, children, attrs }: { settings: Settings; name: string; children: ReactNode; attrs?: Record<string, string | undefined> }) {
   return (
-    <section className={`block ${name}`} data-scheme={settings.scheme || 'bg'} data-pad={settings.padding || 'm'} style={ownColors(settings)} {...attrs}>
+    <section
+      className={`block ${name}`}
+      data-scheme={settings.scheme || 'bg'}
+      data-wave={settings.scheme && settings.scheme !== 'bg' ? '' : undefined}
+      data-pad={settings.padding || 'm'}
+      style={ownColors(settings)}
+      {...attrs}
+    >
       {children}
     </section>
   )

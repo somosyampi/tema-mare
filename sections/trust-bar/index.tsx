@@ -30,7 +30,14 @@ export default function TrustBar({ settings, store }: Props) {
   )
 
   return (
-    <section className="trust" data-scheme={settings.scheme || 'accent'} data-layout={marquee ? 'marquee' : 'row'} style={ownColors(settings)} aria-label={settings.title || 'Vantagens da loja'}>
+    <section
+      className="trust"
+      data-scheme={settings.scheme || 'accent'}
+      data-wave={settings.scheme === 'bg' ? undefined : ''}
+      data-style={marquee ? 'marquee' : 'row'}
+      style={ownColors(settings)}
+      aria-label={settings.title || 'Vantagens da loja'}
+    >
       <div className="trust-inner">
         {!marquee && settings.title && <p className="trust-title">{settings.title}</p>}
         <div className="trust-track">
