@@ -9,5 +9,85 @@
     "img": [
       "https://i.ytimg.com"
     ]
+  },
+  "catalog": {
+    "description": "Moda praia e resort com cara de férias: ondas entre as seções, arcos nas fotos e uma página de produto em carrossel horizontal. Monte seu biquíni, lookbook com compre o look, tabela de medidas e landing pages prontas para vender a coleção de verão.",
+    "highlights": [
+      "Ondas entre as seções, arcos nas fotos e um pôr do sol quando não há banner",
+      "Produto em carrossel horizontal, em grade ou com foto única",
+      "Monte seu biquíni: top e calcinha lado a lado, de duas coleções",
+      "Lookbook com pontos de compre o look sobre as fotos",
+      "Tabela de medidas, cuidados com a peça e compre o conjunto",
+      "Banner de tela cheia com vídeo do YouTube, mudo e em loop",
+      "Landing pages com pré-venda, contagem e barra de compra fixa",
+      "Três estilos prontos: Beira-mar, Coral e Noite de verão"
+    ],
+    "changes": [
+      "Primeira versão do tema, com ondas entre as seções, produto em carrossel horizontal, Monte seu biquíni, lookbook e landing pages para o verão."
+    ],
+    "segments": [
+      "moda"
+    ],
+    "features": [
+      "compre-o-look",
+      "lookbook",
+      "guia-de-tamanhos",
+      "video-no-banner",
+      "contagem-regressiva",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "demo": "https://tema-mare.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner de pôr do sol no mar e o cabeçalho transparente"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com o banner de tela cheia"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com as fotos num carrossel horizontal na largura toda"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com o carrossel de fotos e o preço"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com o topo em faixa de areia com onda e os atalhos de subcategoria"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a faixa de benefícios e o bloco de compra"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular"
+      }
+    ]
   }
 }
