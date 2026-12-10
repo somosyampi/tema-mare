@@ -5235,7 +5235,7 @@ button.gallery-main:enabled {
 .pdp-photos {
   --rail-top: 50%;
 
-  grid-auto-columns: 84%;
+  grid-auto-columns: 70%;
   gap: 10px;
   margin-inline: calc(-1 * var(--gutter));
   padding-inline: var(--gutter);
@@ -5943,7 +5943,12 @@ button.gallery-main:enabled {
 
 @media (max-width: 999.98px) {
   .pdp-photos + .pdp-main {
-    margin-top: 24px;
+    margin-top: 16px;
+  }
+
+  .product-info > .product-facts {
+    order: 5;
+    margin-top: 20px;
   }
 
   .pdp-story {

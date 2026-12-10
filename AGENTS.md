@@ -106,8 +106,10 @@ desenha.
 - A página de produto tem três layouts (`product_layout`): o carrossel na largura toda com título, preço e compra
   lado a lado logo embaixo e a descrição depois, a grade de fotos com a compra fixa ao lado e a foto única com
   miniaturas. No carrossel, a altura das fotos (`--rail-h`) acompanha a da tela para o preço, o Pix e o botão (ou a
-  numeração) caberem na primeira tela, a partir de 1440 × 900. Nos dois primeiros, as fotos saem fora da `ProductView`, que fica com a galeria escondida
-  e o mesmo `sizes` da primeira foto, para o navegador baixá-la uma vez só. Com uma foto só, vale a foto única.
+  numeração) caberem na primeira tela, a partir de 1440 × 900. No celular, a referência desce para o fim da coluna
+  de compra e, no carrossel e na grade, cada foto ocupa 70% da largura: o preço e o Pix aparecem na primeira tela.
+  Nos dois primeiros, as fotos saem fora da `ProductView`, que fica com a galeria escondida e o mesmo `sizes` da
+  primeira foto, para o navegador baixá-la uma vez só. Com uma foto só, vale a foto única.
 - O que o tema passa à `ProductView` (guia de tamanhos, garantias, kits, descrição) chega dentro de um
   `yampi-slot`, com `display: contents`: a ordem visual da coluna de compra sai de `order` no CSS, com o guia de
   tamanhos logo acima do botão. No carrossel do computador, as três colunas são multicoluna (`columns`), que segue
