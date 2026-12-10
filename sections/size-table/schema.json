@@ -1,6 +1,6 @@
 {
   "name": "Tabela de medidas",
-  "icon": "ruler",
+  "icon": "table",
   "pages": [
     "product",
     "landing",
