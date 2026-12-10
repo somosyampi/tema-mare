@@ -2059,10 +2059,18 @@ main:not([data-waves='none']) .listing[data-head='band'] .listing-head::after {
 
 .image-text-art,
 .lp-story[data-art] .landing-story::before,
-.look-rail .look-media {
+.look-rail .look-media,
+.look-rail .look-media img::after {
   background:
     radial-gradient(circle at 50% 54%, var(--c-sun) 0 13%, transparent 13.5%),
     linear-gradient(var(--art-sky) 0 56%, var(--art-sea) 56% 68%, var(--art-deep) 68%);
+}
+
+/* O Chrome e o Firefox só desenham o ::after de uma <img> quando ela não carrega: cobre o ícone de imagem quebrada. */
+.look-rail .look-media img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
 }
 
 .category-grid {

@@ -42,7 +42,8 @@ este arquivo, como trabalhar no tema.
 5. **Cor só pelos tokens.** As configurações globais escrevem `--c-*` em `:root`; as seções usam os tokens de
    contexto (`--bg`, `--fg`, `--fg-2`, `--line`, `--tint`, `--btn`), que o esquema de cores (`data-scheme`) de cada
    seção troca. Cor fixa no CSS, só no que fica sobre foto. As artes que fazem as vezes de foto (o pôr do sol do
-   banner sem imagem, os ladrilhos de categoria sem capa) também saem dos tokens (`--art-sky`, `--art-sea`).
+   banner sem imagem, os ladrilhos de categoria sem capa, o quadro do lookbook sem foto ou com a foto quebrada)
+   também saem dos tokens (`--art-sky`, `--art-sea`).
 6. **O `schema.json` é o contrato com o editor e com a API.** Patch e minor só acrescentam campos, com valor
    padrão. Renomear, trocar o tipo ou tirar um campo ou uma seção é versão major e pede migração da configuração
    das lojas.
