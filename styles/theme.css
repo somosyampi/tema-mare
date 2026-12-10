@@ -1843,7 +1843,7 @@ main:not([data-waves='none']) .listing[data-head='band'] .listing-head::after {
   border: 2px dashed rgb(255 255 255 / 0.9);
   border-radius: 50%;
   color: #fff;
-  font: 400 clamp(18px, 1.6vw, 24px) / 1 var(--heading);
+  font: 400 clamp(18px, 1.6vw, 24px) / 1.2 var(--heading);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   box-shadow: 0 0 0 6px rgb(255 255 255 / 0.16);
@@ -2559,7 +2559,7 @@ main:not([data-waves='none']) .listing[data-head='band'] .listing-head::after {
   border-radius: 50%;
   background: var(--c-sun);
   color: #13303d;
-  font: 400 18px / 1 var(--heading);
+  font: 400 18px / 1.2 var(--heading);
   rotate: -8deg;
 }
 
