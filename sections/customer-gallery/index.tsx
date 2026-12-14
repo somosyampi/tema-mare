@@ -1,5 +1,5 @@
-import type { CardProduct } from '@yampi/store-components/lib/types'
-import type { ImageValue } from '@yampi/storefront-core/model'
+import type { CardProduct } from '@useyampi/store-components/lib/types'
+import type { ImageValue } from '@useyampi/storefront-core/model'
 import { Actions, Block, Hint, Intro, type Props, type Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'
