@@ -1,6 +1,6 @@
 {
   "name": "Maré",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,7 @@
       "Três estilos prontos: Beira-mar, Coral e Noite de verão"
     ],
     "changes": [
-      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
+      "Produtos e coleções com o endereço \"categoria\", \"colecao\" ou \"promocao\" voltam a ter o link certo"
     ],
     "segments": [
       "moda"
