@@ -1,5 +1,5 @@
-import { youtubeId } from '@yampi/store-components/lib/format'
-import type { Banner } from '@yampi/store-components/lib/home'
+import { youtubeId } from '@useyampi/store-components/lib/format'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import type { CSSProperties } from 'react'
 import { Actions, Art, isFirst, type Props } from '../../src/shared'
 
